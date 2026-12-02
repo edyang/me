@@ -1,0 +1,73 @@
+{
+  "status": "published",
+  "run_date": "2026-12-02",
+  "base_commit": "239c3f7d3c673405a26283d6c14f0170b184ff07",
+  "note_id": "ssh-multihop-web-forwarding-boundary",
+  "article_date": "2026-11-24",
+  "schedule_reason": "Retained state next article date, seven days after previous article; actual execution delayed eight days. One article this run; next planned 2026-12-01 remains due. No claim of earlier experiment or earlier deployment.",
+  "new_articles": 1,
+  "updated_articles": 0,
+  "source_coverage": "Accessible fragments only; overlap window 2026-11-17 through 2026-12-01. Selected prior-to-article-date SSH/HTTP troubleshooting. Other topics remain unprocessed.",
+  "deduplication": "Existing remote-debugging-readonly note describes general evidence gathering; this independent note adds OpenSSH multi-hop connection-origin semantics, A/B endpoint selection, commands, forwarding policy, proxy and application protocol failure boundaries. Existing GitHub SSH key note concerns identity rather than web tunneling.",
+  "privacy_review": "Generalized equipment, roles and network topology; only reserved example domains, public tool ports and loopback addresses retained. No customer, person, device ID, private IP, production settings, internal interfaces, attachments or raw chats. Semantic review and source validator scan passed.",
+  "evidence_boundary": "Observed management-origin HTTP connection timeout and usable SSH shell; no verified onsite recovery. Proposals and command checks are not a production success claim.",
+  "version_check": "OpenSSH 7.3 official release 2016-08-01 provides ProxyJump. Fixed OpenSSH V_9_9_P2 ssh.1/ssh_config.5 and curl-8_12_1 option docs checked via connected GitHub; noproxy Added 7.19.4. All used command behaviors predate article.",
+  "local_validation": "python3 scripts/validate_tech_notes.py passed 507 notes / 507 SVGs. Bash examples parsed with bash -n. SSH configurations A/B expanded with ssh -G and verified target/ProxyJump/LocalForward/ExitOnForwardFailure. No remote SSH test attempted. SVG XML, 1280x820 size, Chinese font and rendered layout visually checked; git diff --check and all four remote branch/local byte comparisons passed.",
+  "content_commit": "05ce5ef5f0e26b0078c332f0c49fcce5406820e0",
+  "merge_commit": "8cd4cb69fa54a007af2ed045eea71ca7fad496e3",
+  "content_pr": 18,
+  "ci_pr_run": 46776336141,
+  "source_validation": "passed",
+  "jekyll_rendered_validation": "passed",
+  "ci_master_run": 46776490856,
+  "master_validation": "passed",
+  "pages_run": 46776488855,
+  "pages_conclusion": "success",
+  "publication": "verified",
+  "verified_at": "2026-12-02T00:11:27.673382+00:00",
+  "live_verification": [
+    {
+      "url": "https://edyang.me/tech/2026/11/24/ssh-multihop-web-forwarding-boundary/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e39fce743d45802f1af692541e44d60eff45e55bbac7be4a3a2de7b7e1a2daf8",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/img/tech-notes/ssh-multihop-web-forwarding-boundary.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "sha256": "2925ff315056ba07b10411263211b63b41218914120fc4908a9e1804d3d4ed99",
+      "valid": true,
+      "matches_repository_bytes": true
+    },
+    {
+      "url": "https://edyang.me/tech-notes/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c6d0736bc869dfa6afdb1bcb2a0f737876f86c86238336bf47c91cf3c4d7b520",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "0c7b50b166b83f87b645311cf9d55313bda784680148e9948b702aa2dd640bb5",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/archive/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e4c151ce213bc60e056291c457733d6bc88abf29922697fd59e1b3f48218705f",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/feed.xml",
+      "status": 200,
+      "content_type": "application/xml",
+      "sha256": "ced7ee1a4ff66598e687c697092e2b01aeda3f66b9bb83f24ccb83e788fe3b4c",
+      "valid": true
+    }
+  ]
+}
