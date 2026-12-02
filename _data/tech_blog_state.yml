@@ -1,7 +1,7 @@
 format_version: 3
-article_count: 506
-last_article_date: '2026-11-17'
-next_article_date: '2026-11-24'
+article_count: 507
+last_article_date: '2026-11-24'
+next_article_date: '2026-12-01'
 min_interval_days: 5
 max_interval_days: 10
 first_article_date: '2013-01-05'
@@ -2030,16 +2030,20 @@ topics:
   title: Android WebView 灰屏排障：用业务就绪信号约束页面恢复
   date: '2026-11-17'
   permalink: /tech/2026/11/17/android-webview-gray-screen-readiness/
+- note_id: ssh-multihop-web-forwarding-boundary
+  title: SSH 多跳访问边缘网页：本地转发的连接究竟从哪里发起
+  date: '2026-11-24'
+  permalink: /tech/2026/11/24/ssh-multihop-web-forwarding-boundary/
 historical_coverage:
   start: 2013-01
   end: 2019-12
   min_articles_per_month: 3
   article_count: 252
 last_processed_window:
-  from: '2026-11-03'
-  through: '2026-11-24'
+  from: '2026-11-17'
+  through: '2026-12-01'
   overlap_days: 7
   coverage: accessible_fragments_only
   processed_note_ids:
-  - android-webview-gray-screen-readiness
+  - ssh-multihop-web-forwarding-boundary
   unprocessed_topics_remain: true

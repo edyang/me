@@ -1,3 +1,18 @@
+- title: SSH 多跳访问边缘网页：本地转发的连接究竟从哪里发起
+  tags:
+  - SSH
+  - 网络排障
+  - 边缘计算
+  note_id: ssh-multihop-web-forwarding-boundary
+  permalink: /tech/2026/11/24/ssh-multihop-web-forwarding-boundary/
+  privacy_reviewed: true
+  content_revision: 3
+  images:
+  - /img/tech-notes/ssh-multihop-web-forwarding-boundary.svg
+  technology_since: '2016-08-01'
+  date: '2026-11-24'
+  path: _posts/2026-11-24-ssh-multihop-web-forwarding-boundary.md
+  sha256: 5bff309375afa33cc0d543cc14e3f8b57a33546a417c01b4ec1b14e49f51aaa9
 - title: Android WebView 灰屏排障：用业务就绪信号约束页面恢复
   tags:
   - Android
