@@ -1,0 +1,74 @@
+{
+  "status": "published",
+  "run_date": "2026-12-09",
+  "base_commit": "acc8e7f03ee261b8575c2a6b6975ced62ca837e8",
+  "note_id": "single-camera-action-event-counting",
+  "article_date": "2026-12-01",
+  "schedule_reason": "Retained state next_article_date, seven days after previous article; actual execution delayed eight days. One article this run; next planned 2026-12-08 remains due. No claim of earlier deployment or experiments.",
+  "new_articles": 1,
+  "updated_articles": 0,
+  "source_coverage": "Accessible fragments only; overlap window 2026-11-24 through 2026-12-08. Selected pre-article-date research demo action-counting requirements; other retrieved topics remain unprocessed.",
+  "deduplication": "Existing articles discuss robotic execution status and workflow verification; this independent note addresses human action evidence, stable posture transitions, once-per-episode latching, unknown observations and event persistence.",
+  "privacy_review": "Generalized single-camera research scenario and software stack. No identity, biometric sample, face image, private address, device IDs, attachments, internal interfaces or production parameters. Semantic review plus validator scans passed; all timing values are explicit synthetic program inputs.",
+  "evidence_boundary": "Face login demo completion is a prior premise. Action recognition remains proposed; no deployment, accuracy, frame-rate, acceptance or benefit claims. Executed tests cover logic only, not model accuracy.",
+  "version_check": "BlazePose and MediaPipe Hands papers dated June 2020 opened. Fixed MediaPipe v0.10.21 Pose/Hands documentation inspected via connected GitHub; release published 2025-02-07T22:57:15Z, before article date. Standalone Python example uses 3.8-compatible language features.",
+  "local_validation": "python3 scripts/validate_tech_notes.py passed 508 notes / 508 diagrams. Python example and counterexamples passed: persistent action once, initial active ignored, stable release/rearm, UNKNOWN, sampling gap, duplicate timestamp rejection, and sampling-rate change. SVG XML and 1240x800 dimensions verified, rasterized and visually reviewed with Chinese font. git diff --check and all four local/remote branch byte comparisons passed.",
+  "content_commit": "f56059e9d9ade82fdb2e484648d7ae05ad9a140a",
+  "merge_commit": "7611073a258da2267e1fe0c38b53a83c64fd3e15",
+  "content_pr": 20,
+  "ci_pr_run": 48193291310,
+  "source_validation": "passed",
+  "jekyll_rendered_validation": "passed",
+  "ci_master_run": 48193458425,
+  "master_validation": "passed",
+  "pages_run": 48193457639,
+  "pages_conclusion": "success",
+  "publication": "verified",
+  "rss_date_verification": "Article RSS pubDate resolves to 2026-12-01 Asia/Shanghai; ordinary article date checked on page.",
+  "verified_at": "2026-12-09T00:11:09.743962+00:00",
+  "live_verification": [
+    {
+      "url": "https://edyang.me/tech/2026/12/01/single-camera-action-event-counting/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "0162608e87a5bcccb2ade878849b45de72fd84a873ef755d144b6aeb2d4a5af0",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/img/tech-notes/single-camera-action-event-counting.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "sha256": "18e9c286edad79ae4c5c89dcaffd0bf608517c5d550c99766fccbe286fa96c51",
+      "valid": true,
+      "matches_repository_bytes": true
+    },
+    {
+      "url": "https://edyang.me/tech-notes/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "9e93acbe2d965bf8af8d06ed3d7472a7d572e90b2a5f343f000bbd5cacf051d5",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "2b58f1ef891c9f78f3b4174cee827a699b42485ffcce5583eba831e4082f61a7",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/archive/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "251d42636d79c2ec6313c2354294d768c7a6935ba0d19a7f19c566f37e0afb08",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/feed.xml",
+      "status": 200,
+      "content_type": "application/xml",
+      "sha256": "bc742f9e8b6715d5dfcefde57d2e00240f43bc4091898427de929060e64eb043",
+      "valid": true
+    }
+  ]
+}
