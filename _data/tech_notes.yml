@@ -1,3 +1,18 @@
+- title: 单摄像头动作计数：怎样把连续识别结果变成一次事件
+  tags:
+  - 计算机视觉
+  - 时序状态机
+  - Python
+  note_id: single-camera-action-event-counting
+  permalink: /tech/2026/12/01/single-camera-action-event-counting/
+  privacy_reviewed: true
+  content_revision: 3
+  images:
+  - /img/tech-notes/single-camera-action-event-counting.svg
+  technology_since: '2025-02-07'
+  date: '2026-12-01'
+  path: _posts/2026-12-01-single-camera-action-event-counting.md
+  sha256: 0734b702514cc92591e3e100fa3e6688d81bca370f4b38288ebfb4ff2b7ea2cc
 - title: SSH 多跳访问边缘网页：本地转发的连接究竟从哪里发起
   tags:
   - SSH

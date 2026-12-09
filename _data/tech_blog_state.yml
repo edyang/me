@@ -1,7 +1,7 @@
 format_version: 3
-article_count: 507
-last_article_date: '2026-11-24'
-next_article_date: '2026-12-01'
+article_count: 508
+last_article_date: '2026-12-01'
+next_article_date: '2026-12-08'
 min_interval_days: 5
 max_interval_days: 10
 first_article_date: '2013-01-05'
@@ -2034,16 +2034,20 @@ topics:
   title: SSH 多跳访问边缘网页：本地转发的连接究竟从哪里发起
   date: '2026-11-24'
   permalink: /tech/2026/11/24/ssh-multihop-web-forwarding-boundary/
+- note_id: single-camera-action-event-counting
+  title: 单摄像头动作计数：怎样把连续识别结果变成一次事件
+  date: '2026-12-01'
+  permalink: /tech/2026/12/01/single-camera-action-event-counting/
 historical_coverage:
   start: 2013-01
   end: 2019-12
   min_articles_per_month: 3
   article_count: 252
 last_processed_window:
-  from: '2026-11-17'
-  through: '2026-12-01'
+  from: '2026-11-24'
+  through: '2026-12-08'
   overlap_days: 7
   coverage: accessible_fragments_only
   processed_note_ids:
-  - ssh-multihop-web-forwarding-boundary
+  - single-camera-action-event-counting
   unprocessed_topics_remain: true
