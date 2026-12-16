@@ -1,7 +1,7 @@
 format_version: 3
-article_count: 508
-last_article_date: '2026-12-01'
-next_article_date: '2026-12-08'
+article_count: 509
+last_article_date: '2026-12-08'
+next_article_date: '2026-12-15'
 min_interval_days: 5
 max_interval_days: 10
 first_article_date: '2013-01-05'
@@ -2038,16 +2038,20 @@ topics:
   title: 单摄像头动作计数：怎样把连续识别结果变成一次事件
   date: '2026-12-01'
   permalink: /tech/2026/12/01/single-camera-action-event-counting/
+- note_id: ethernet-switch-link-loss-isolation
+  title: 交换机灯亮却整体掉线：用链路状态与交叉替换缩小故障范围
+  date: '2026-12-08'
+  permalink: /tech/2026/12/08/ethernet-switch-link-loss-isolation/
 historical_coverage:
   start: 2013-01
   end: 2019-12
   min_articles_per_month: 3
   article_count: 252
 last_processed_window:
-  from: '2026-11-24'
-  through: '2026-12-08'
+  from: '2026-12-01'
+  through: '2026-12-15'
   overlap_days: 7
   coverage: accessible_fragments_only
   processed_note_ids:
-  - single-camera-action-event-counting
+  - ethernet-switch-link-loss-isolation
   unprocessed_topics_remain: true
