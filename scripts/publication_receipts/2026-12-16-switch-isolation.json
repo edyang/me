@@ -1,0 +1,74 @@
+{
+  "status": "published",
+  "run_date": "2026-12-16",
+  "base_commit": "4b7d778b06bb2eb924bf857fd8a4b8184ffdbedb",
+  "note_id": "ethernet-switch-link-loss-isolation",
+  "article_date": "2026-12-08",
+  "schedule_reason": "Retained state next_article_date, seven days after previous article; actual execution delayed eight days. One article this run; next planned 2026-12-15 remains due. No claim of earlier experiment or deployment.",
+  "new_articles": 1,
+  "updated_articles": 0,
+  "source_coverage": "Accessible fragments only; overlapping window 2026-12-01 through 2026-12-15. Selected pre-article-date switch troubleshooting observations. Other retrieved topics remain unprocessed.",
+  "deduplication": "Existing USB Ethernet article concerns missing host interface after reboot; SSH article concerns final TCP origin. This independent note addresses existing interface carrier loss, device/power confounding, minimal-link comparison and staged load isolation.",
+  "privacy_review": "Generalized computer/camera/switch setup; no vendor, model, client, person, location, real topology, private IP, MAC, serial, credentials, attachment or production settings. Example interface name is generic; no raw diagnostic output committed. Semantic review plus validator scans passed.",
+  "evidence_boundary": "Observed simultaneous camera and computer network loss, host indication of disconnected cable, lights remaining on, intermittent recovery after power cycling, and recovery with a replacement switch plus its own adapter. Original adapter not isolated; no specific component or repair-success claim.",
+  "version_check": "Fixed Linux v6.6 operstates and sysfs-class-net ABI read via connected GitHub; official tag timestamp 2023-10-30T02:31:08Z. iproute2 v6.6.0 ip-monitor manual confirms short timestamps/device filter. Basic ethtool read query checked against project manual; no new-version-only options used.",
+  "local_validation": "python3 scripts/validate_tech_notes.py passed 509 notes / 509 diagrams. Three Bash snippets passed bash -n; no physical hardware test claimed. SVG XML, 1280x860 size and Chinese rasterized layout verified visually. git diff --check and all four local/remote branch byte comparisons passed.",
+  "content_commit": "defc8654c150bd1170893397b1fb1b39e86cf4d4",
+  "merge_commit": "83cf28348e3549c200d3bed84943a8a634fbbc97",
+  "content_pr": 22,
+  "ci_pr_run": 49679215059,
+  "source_validation": "passed",
+  "jekyll_rendered_validation": "passed",
+  "ci_master_run": 49679365041,
+  "master_validation": "passed",
+  "pages_run": 49679362768,
+  "pages_conclusion": "success",
+  "publication": "verified",
+  "rss_date_verification": "RSS pubDate resolves to 2026-12-08 Asia/Shanghai; ordinary date checked on page.",
+  "verified_at": "2026-12-16T00:02:36.976074+00:00",
+  "live_verification": [
+    {
+      "url": "https://edyang.me/tech/2026/12/08/ethernet-switch-link-loss-isolation/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "530756330120c722d41fc7c7d397e458ee6c84d8c0e6ad05473966ed927410c7",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/img/tech-notes/ethernet-switch-link-loss-isolation.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "sha256": "c8928d4fc579cafd4d59361eac251006d0ab0cbbe545b620fb4d8197acd333aa",
+      "valid": true,
+      "matches_repository_bytes": true
+    },
+    {
+      "url": "https://edyang.me/tech-notes/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "a78cc5270a464d94709670c5e6ee9d9a2e4564fdd2d0128a9d6667487b43aa0c",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "317421da6043a37630d2434ad1bab5a27f0069c15eef87e13a6b441334f2dda1",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/archive/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "65e94570450543d9e41bd0a86d3ccce1870db15ffbe5c3f7f8774021cfcf7b36",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/feed.xml",
+      "status": 200,
+      "content_type": "application/xml",
+      "sha256": "604e7ae3c97e95d90058184d2e746b949c32ed5ef75ce68acd24c2d88f9d342c",
+      "valid": true
+    }
+  ]
+}
