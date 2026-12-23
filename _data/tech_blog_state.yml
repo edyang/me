@@ -1315,7 +1315,7 @@ topics:
   date: '2022-01-09'
   permalink: /tech/2022/01/09/industrial-command-ack/
 - note_id: iot-measurement-timestamp
-  title: 工业采集时间戳：扫描周期与平台时间
+  title: 工业采集时间戳：多采样率数据怎样按共同窗口关联
   date: '2022-01-19'
   permalink: /tech/2022/01/19/iot-measurement-timestamp/
 - note_id: node-red-flow-state
@@ -2048,10 +2048,10 @@ historical_coverage:
   min_articles_per_month: 3
   article_count: 252
 last_processed_window:
-  from: '2026-12-01'
-  through: '2026-12-15'
+  from: '2026-12-08'
+  through: '2026-12-22'
   overlap_days: 7
   coverage: accessible_fragments_only
   processed_note_ids:
-  - ethernet-switch-link-loss-isolation
+  - iot-measurement-timestamp
   unprocessed_topics_remain: true
