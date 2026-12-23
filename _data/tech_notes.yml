@@ -2231,16 +2231,6 @@
   privacy_reviewed: true
   content_revision: 4
   sha256: 173883e62f34ef89d41f4db243b177dd5d7c8e19f4117a1d01d8d896a3825dee
-  path: _posts/2022-01-19-iot-measurement-timestamp.md
-  date: '2022-01-19'
-  permalink: /tech/2022/01/19/iot-measurement-timestamp/
-  tags: *id006
-  images:
-  - /img/tech-notes/iot-measurement-timestamp.svg
-  technology_since: '2019-01-01'
-  privacy_reviewed: true
-  content_revision: 3
-  sha256: a5cc5f9be45d5ea363ea66fad13962b526c31d7f49cdcee14563f9e9fc562f3c
 - note_id: industrial-command-ack
   title: 工业远程命令：受理、执行和完成回执
   path: _posts/2022-01-09-industrial-command-ack.md
