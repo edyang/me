@@ -1,0 +1,77 @@
+{
+  "status": "published",
+  "run_date": "2026-12-23",
+  "base_commit": "664d48fe2c1c8acc7f8d67a67f03217af2179a2a",
+  "note_id": "iot-measurement-timestamp",
+  "article_date": "2022-01-19",
+  "schedule_reason": "Same-topic new material updates original note and preserves article date, URL and note_id. No new chronology slot consumed: last_article_date 2026-12-08 and next_article_date 2026-12-15 remain unchanged. No historical rebuild or newly dated experiment claim.",
+  "new_articles": 0,
+  "updated_articles": 1,
+  "content_revision": 4,
+  "source_coverage": "Accessible fragments only; overlap window 2026-12-08 through 2026-12-22. Generalized multi-sensor time-alignment questions, not a full chat export or customer attachment.",
+  "deduplication": "Updated existing industrial acquisition timestamp note rather than publishing a second article about source/receive time. Expanded into common multirate windows, clock mapping, missing/late quality, resampling and verification boundaries.",
+  "privacy_review": "Only general acquisition relationships retained. Excluded customer, project identities, exact sensor/production settings, internal protocols/interfaces, addresses, personal paths, credentials and attachments. All numeric program inputs explicitly synthetic. Semantic review and source validator scan passed.",
+  "evidence_boundary": "Proposed engineering design and software-only examples. No field synchronization accuracy, sampling completeness, short-horizon prediction, customer acceptance or performance success asserted.",
+  "version_check": "CPython v3.9.6 time.rst and Flink release-1.13.0 time.md read via connected GitHub; official Flink 1.13.0 release dated 2021-05-03. SciPy 1.7.1 documentation read and release timestamp 2021-08-02T02:24:12Z checked. All described concepts/APIs predate retained 2022-01-19 article date; no dependency on newer patch documentation.",
+  "local_validation": "python3 scripts/validate_tech_notes.py passed 509 notes / 509 diagrams. Extracted Python example and tests passed for order invariance, identical/conflicting duplicates, left-closed/right-open boundary, invalid quality, empty data, long gap, repeated timestamp and nonfinite input rejection. SVG XML, 1280x850 size and Chinese rasterized layout visually checked. Final four branch files matched local validated bytes; git diff --check passed.",
+  "premerge_correction": "Initial registry upload duplicated fields; remote byte comparison caught it and latest commit corrected it before successful source/rendered validation and merge. Initial failing CI was not merged. Git used the runtime trusted CA bundle with verification retained.",
+  "content_commit": "c7896aff19a96b78b67928547c343391c2db61ea",
+  "merge_commit": "ab3e490c58fe09828201ec404d12c473563a3f0e",
+  "content_pr": 24,
+  "ci_pr_run": 51204123941,
+  "source_validation": "passed",
+  "jekyll_rendered_validation": "passed",
+  "ci_master_run": 51204337022,
+  "master_validation": "passed",
+  "pages_run": 51204334201,
+  "pages_conclusion": "success",
+  "publication": "verified",
+  "rss_verification": "Feed retains configured latest-50 limit; updated 2022 article is outside that range. Feed and homepage remained unchanged; archive title and link checked.",
+  "verified_at": "2026-12-23T00:06:18.015789+00:00",
+  "live_verification": [
+    {
+      "url": "https://edyang.me/tech/2022/01/19/iot-measurement-timestamp/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b61e14c66a951905b5533000a113fe705473edda3b3533ca050becb7fa2b8f12",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/img/tech-notes/iot-measurement-timestamp.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "sha256": "f50f02008b91e49a26c7dc1d515d3984dd4e7f49904606366bcd0121c7f6d4a3",
+      "valid": true,
+      "matches_repository_bytes": true
+    },
+    {
+      "url": "https://edyang.me/tech-notes/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "6776517e8cf9a721d77bf0a8592992657ea02ef4df0d236b2e1c58cc9058e0d7",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/archive/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b2d80ef1ff0d0aefa092181d9cd5a87fca68339f8823946d5eeba8bff879281d",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "317421da6043a37630d2434ad1bab5a27f0069c15eef87e13a6b441334f2dda1",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/feed.xml",
+      "status": 200,
+      "content_type": "application/xml",
+      "sha256": "604e7ae3c97e95d90058184d2e746b949c32ed5ef75ce68acd24c2d88f9d342c",
+      "valid": true,
+      "historical_article_outside_unchanged_latest_50_feed": true
+    }
+  ]
+}
