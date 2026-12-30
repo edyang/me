@@ -1,0 +1,102 @@
+{
+  "status": "published",
+  "run_date": "2026-12-30",
+  "base_commit": "5d8e973b218f6a6cb83984dfa6a9f6d630469a4c",
+  "note_id": "mqtt-topic-access-scope",
+  "article_date": "2021-03-17",
+  "new_articles": 0,
+  "updated_articles": 1,
+  "content_revision": 4,
+  "schedule_reason": "Same-topic material updates original note, preserving date, URL and note_id. Actual run is 2026-12-30; next new-article slot 2026-12-15 is already due, but this update consumes no chronology slot. last_article_date 2026-12-08 and next_article_date 2026-12-15 remain unchanged. No historical reconstruction or newly backdated experiment claim.",
+  "source_coverage": "Accessible fragments only, overlap window 2026-12-15 through 2026-12-29; broad retrieval followed by targeted MQTT connection-scope retrieval. Not a complete chat export.",
+  "deduplication": "Existing mqtt-topic-access-scope covers topic and access scope. Updated it instead of adding a duplicate broker-routing article. Other recent subjects remain unprocessed.",
+  "privacy_review": "Generalized local producer, realtime display, separate management broker, uploader and dependent consumers. Removed identities, equipment/customer combinations, actual addresses, internal module paths, interfaces, credentials and production parameters. No raw retrievals or customer attachments committed. Semantic review and validator scan passed.",
+  "evidence_boundary": "Engineering proposal and read-only probe; no field repair, unchanged-upload guarantee, end-to-end delivery, performance or customer acceptance asserted. Offline callback tests and pinned-library construction are distinguished from broker integration.",
+  "version_check": "OASIS MQTT 3.1.1 standard dated 2014-10-29 opened. Paho v1.5.1 README and client source read via connected GitHub; PyPI release upload 2020-09-22T18:48:38Z checked. Mosquitto v1.6.12 versioned bridge manual read; official release dated 2020-08-19 checked. Python 3.8 and described APIs predate retained article date.",
+  "local_validation": "python3 scripts/validate_tech_notes.py passed 509 notes / 509 SVGs. Offline example tests passed compile, isolated config, rejected CONNACK, matching/nonmatching SUBACK MID, refusal/downgrade, disconnect/reconnect, subscribe failure, retain/topic filters, metadata-only logging and input boundaries. Actual paho-mqtt 1.5.1 construction/async scheduling checked without opening a broker socket; TLS hostname and certificate validation enabled. SVG XML/viewBox 1280x900, rasterized layout and PNG full decoding checked. All four remote branch and merged-master files matched local validated bytes. git diff --check passed.",
+  "content_commit": "c1a0d4c2eec632ed982867485eec0a495731b92c",
+  "content_pr": 26,
+  "ci_pr_run": 52642514342,
+  "source_validation": "passed",
+  "jekyll_rendered_validation": "passed",
+  "merge_commit": "79f8a054a3dfe912f7641deb1e5db7361658afe7",
+  "ci_master_run": 52642744169,
+  "master_validation": "passed",
+  "pages_run": 52642742369,
+  "pages_conclusion": "success",
+  "publication": "verified",
+  "rss_verification": "Updated 2021 article remains outside configured latest-50 RSS. Feed/homepage unchanged and valid; new title/link checked in technical archive and archive.",
+  "repository_files": [
+    {
+      "path": "_posts/2021-03-17-mqtt-topic-access-scope.md",
+      "sha256": "ea96a4be5a4a8e5165a7159f0d760be641d1d97e257ff1a1df8af021f07226e4",
+      "bytes": 15042,
+      "matches": true
+    },
+    {
+      "path": "img/tech-notes/mqtt-topic-access-scope.svg",
+      "sha256": "bd8e016c4eb4673d368d71cf2df83aeb7cee109aa017ba09375e7b65f5b61a97",
+      "bytes": 5339,
+      "matches": true
+    },
+    {
+      "path": "_data/tech_notes.yml",
+      "sha256": "d426f7eb1f60292d28aff76eda9b9de968ef18eda509aa5367f105a2be08cd33",
+      "bytes": 241360,
+      "matches": true
+    },
+    {
+      "path": "_data/tech_blog_state.yml",
+      "sha256": "ea926b1d7a30fa677ee9d4b95809c5bd4bcdbf2dafeaee867eb13c6dd015e842",
+      "bytes": 93455,
+      "matches": true
+    }
+  ],
+  "verified_at": "2026-12-30T00:08:09.493655+00:00",
+  "live_verification": [
+    {
+      "url": "https://edyang.me/tech/2021/03/17/mqtt-topic-access-scope/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "8fc075ec498aa19af7ba61ed9e0c214a5718e8c27ac3a86d8852450ad029749d",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/img/tech-notes/mqtt-topic-access-scope.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "sha256": "bd8e016c4eb4673d368d71cf2df83aeb7cee109aa017ba09375e7b65f5b61a97",
+      "matches_repository_bytes": true,
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/tech-notes/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1f9bf50dca4a84243fdf169e1f67f8c15de923bb7e811d8aa4a3c4ed6ae5130c",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/archive/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c5b1b0427e848e0f576d499a894fd180544ee7505f07092ac7f2bdd2bab8d7d6",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "317421da6043a37630d2434ad1bab5a27f0069c15eef87e13a6b441334f2dda1",
+      "valid": true
+    },
+    {
+      "url": "https://edyang.me/feed.xml",
+      "status": 200,
+      "content_type": "application/xml",
+      "sha256": "604e7ae3c97e95d90058184d2e746b949c32ed5ef75ce68acd24c2d88f9d342c",
+      "older_article_outside_latest_50_feed": true,
+      "valid": true
+    }
+  ]
+}
