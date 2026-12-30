@@ -1,31 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img">
-<title>MQTT 主题设计：设备身份、命令和访问范围：实现与验证关系</title>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#2b658e"/></marker></defs>
-<rect width="1200" height="700" rx="16" fill="#f5f8fb"/>
-<text x="40" y="48" font-size="28" font-weight="700" fill="#1e3d58" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">MQTT 主题设计：设备身份、命令和访问范围</text>
-<text x="40" y="120" font-size="18" font-weight="400" fill="#1e3d58" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">输入条件、处理关系和验证范围</text>
-<rect x="40" y="165" width="510" height="150" rx="12" fill="white" stroke="#bdd0df" stroke-width="2"/>
-<circle cx="73" cy="198" r="19" fill="#245b86"/>
-<text x="73" y="205" text-anchor="middle" font-size="19" fill="white" font-family="sans-serif">1</text>
-<text x="64" y="248" font-size="24" font-weight="400" fill="#1e3d58" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">区分遥测状态事件命令</text>
-<rect x="645" y="165" width="510" height="150" rx="12" fill="white" stroke="#bdd0df" stroke-width="2"/>
-<circle cx="678" cy="198" r="19" fill="#245b86"/>
-<text x="678" y="205" text-anchor="middle" font-size="19" fill="white" font-family="sans-serif">2</text>
-<text x="669" y="248" font-size="24" font-weight="400" fill="#1e3d58" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">建立稳定设备身份</text>
-<rect x="645" y="365" width="510" height="150" rx="12" fill="white" stroke="#bdd0df" stroke-width="2"/>
-<circle cx="678" cy="398" r="19" fill="#245b86"/>
-<text x="678" y="405" text-anchor="middle" font-size="19" fill="white" font-family="sans-serif">3</text>
-<text x="669" y="448" font-size="24" font-weight="400" fill="#1e3d58" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">限制主体主题权限</text>
-<rect x="40" y="365" width="510" height="150" rx="12" fill="white" stroke="#bdd0df" stroke-width="2"/>
-<circle cx="73" cy="398" r="19" fill="#245b86"/>
-<text x="73" y="405" text-anchor="middle" font-size="19" fill="white" font-family="sans-serif">4</text>
-<text x="64" y="448" font-size="24" font-weight="400" fill="#1e3d58" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">检查通配符隔离</text>
-<path d="M550 240H631" stroke="#2b658e" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
-<path d="M900 315V351" stroke="#2b658e" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
-<path d="M645 440H564" stroke="#2b658e" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
-<rect x="40" y="558" width="1115" height="102" rx="10" fill="#e8f0f7"/>
-<text x="60" y="590" font-size="18" font-weight="700" fill="#1e3d58" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">验证要点</text>
-<text x="60" y="620" font-size="19" font-weight="400" fill="#1e3d58" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">不能发布别的设备命令</text>
-<text x="425" y="620" font-size="19" font-weight="400" fill="#1e3d58" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">广播有独立授权</text>
-<text x="790" y="620" font-size="19" font-weight="400" fill="#1e3d58" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">旧设备不会误读新协议</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title desc">
+<title id="title">MQTT 连接范围与告警链路</title><desc id="desc">本地事件通过本地 Broker 进入实时界面。上传客户端单独连接管理端 Broker。跨 Broker 同步需要明确的单向桥接或应用转发，管理端消费者的交付结果需要分别验证。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#34566d"/></marker></defs>
+<rect width="1280" height="900" fill="#f3f6fa"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#19384c">
+<text x="45" y="55" font-size="32" fill="#19384c" font-weight="bold">同名 Topic 的交付范围，先由连接关系决定</text>
+<text x="45" y="92" font-size="21" fill="#19384c" font-weight="normal">通用架构示意 · 实线为各自连接；虚线为需另行配置并核验的路径</text>
+<rect x="35" y="125" width="1210" height="260" rx="16" fill="#e8f3ef"/>
+<text x="55" y="162" font-size="24" fill="#246c57" font-weight="bold">本地实时链路</text>
+<rect x="65" y="195" width="280" height="145" rx="12" fill="white" stroke="#246c57" stroke-width="2"/>
+<text x="87" y="234" font-size="26" fill="#246c57" font-weight="bold">事件产生流程</text>
+<text x="87" y="273" font-size="21" fill="#19384c" font-weight="normal">发布指定事件 Topic</text>
+<text x="87" y="304" font-size="21" fill="#19384c" font-weight="normal">不等于管理端已收到</text>
+<rect x="495" y="195" width="290" height="145" rx="12" fill="white" stroke="#246c57" stroke-width="2"/>
+<text x="517" y="234" font-size="26" fill="#246c57" font-weight="bold">本地 Broker</text>
+<text x="517" y="273" font-size="21" fill="#19384c" font-weight="normal">匹配本地订阅与 ACL</text>
+<text x="517" y="304" font-size="21" fill="#19384c" font-weight="normal">独立的逻辑消息服务</text>
+<rect x="935" y="195" width="280" height="145" rx="12" fill="white" stroke="#246c57" stroke-width="2"/>
+<text x="957" y="234" font-size="26" fill="#246c57" font-weight="bold">实时界面</text>
+<text x="957" y="273" font-size="21" fill="#19384c" font-weight="normal">独立告警订阅客户端</text>
+<text x="957" y="304" font-size="21" fill="#19384c" font-weight="normal">连接 → SUBACK → 消费</text>
+<path d="M345 265H490" fill="none" stroke="#34566d" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="365" y="246" font-size="21" fill="#19384c" font-weight="normal">发布</text>
+<path d="M785 265H930" fill="none" stroke="#34566d" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="805" y="246" font-size="21" fill="#19384c" font-weight="normal">交付</text>
+<text x="680" y="422" font-size="24" fill="#8a5a13" font-weight="bold">仅在明确配置后同步</text>
+<text x="680" y="456" font-size="22" fill="#19384c" font-weight="normal">单向桥接 / 应用转发</text>
+<text x="680" y="488" font-size="20" fill="#19384c" font-weight="normal">核对主题映射、队列、事件号</text>
+<rect x="35" y="515" width="1210" height="250" rx="16" fill="#e9eef8"/>
+<text x="55" y="552" font-size="24" fill="#385b99" font-weight="bold">管理端上传与消费链路</text>
+<rect x="65" y="580" width="280" height="145" rx="12" fill="white" stroke="#385b99" stroke-width="2"/>
+<text x="87" y="619" font-size="26" fill="#385b99" font-weight="bold">上传客户端</text>
+<text x="87" y="658" font-size="21" fill="#19384c" font-weight="normal">独立连接配置与身份</text>
+<text x="87" y="689" font-size="21" fill="#19384c" font-weight="normal">审计它是否依赖本地事件</text>
+<rect x="495" y="580" width="290" height="145" rx="12" fill="white" stroke="#385b99" stroke-width="2"/>
+<text x="517" y="619" font-size="26" fill="#385b99" font-weight="bold">管理端 Broker</text>
+<text x="517" y="658" font-size="21" fill="#19384c" font-weight="normal">与本地并非自动互通</text>
+<text x="517" y="689" font-size="21" fill="#19384c" font-weight="normal">同名 Topic 不建立桥接</text>
+<rect x="935" y="580" width="280" height="145" rx="12" fill="white" stroke="#385b99" stroke-width="2"/>
+<text x="957" y="619" font-size="26" fill="#385b99" font-weight="bold">管理端消费者</text>
+<text x="957" y="658" font-size="21" fill="#19384c" font-weight="normal">存档 / 录像触发等</text>
+<text x="957" y="689" font-size="21" fill="#19384c" font-weight="normal">逐一验证最终处理结果</text>
+<path d="M640 345V575" fill="none" stroke="#34566d" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<path d="M345 650H490" fill="none" stroke="#34566d" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="365" y="631" font-size="21" fill="#19384c" font-weight="normal">上传</text>
+<path d="M785 650H930" fill="none" stroke="#34566d" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="805" y="631" font-size="21" fill="#19384c" font-weight="normal">交付</text>
+<text x="55" y="813" font-size="24" fill="#19384c" font-weight="bold">改动边界：只调整实时订阅，也必须核对共享配置和调用依赖。</text>
+<text x="55" y="853" font-size="23" fill="#19384c" font-weight="normal">连接成功 ≠ 订阅获准 ≠ 收到事件 ≠ 界面显示 / 管理端处理完成</text>
+</g></svg>
