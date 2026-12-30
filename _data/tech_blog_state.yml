@@ -1191,7 +1191,7 @@ topics:
   date: '2021-03-07'
   permalink: /tech/2021/03/07/redis-expiry-stampede/
 - note_id: mqtt-topic-access-scope
-  title: MQTT 主题设计：设备身份、命令和访问范围
+  title: MQTT 主题与连接范围：同名 Topic 为什么收不到告警
   date: '2021-03-17'
   permalink: /tech/2021/03/17/mqtt-topic-access-scope/
 - note_id: mqtt-last-will-offline
@@ -2048,10 +2048,10 @@ historical_coverage:
   min_articles_per_month: 3
   article_count: 252
 last_processed_window:
-  from: '2026-12-08'
-  through: '2026-12-22'
+  from: '2026-12-15'
+  through: '2026-12-29'
   overlap_days: 7
   coverage: accessible_fragments_only
   processed_note_ids:
-  - iot-measurement-timestamp
+  - mqtt-topic-access-scope
   unprocessed_topics_remain: true

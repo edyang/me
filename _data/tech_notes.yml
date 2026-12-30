@@ -2592,17 +2592,17 @@
   content_revision: 3
   sha256: aa954656acc44a06394cff6ea7dfce63307137db0037e62a970da8cf5066a2fd
 - note_id: mqtt-topic-access-scope
-  title: MQTT 主题设计：设备身份、命令和访问范围
+  title: MQTT 主题与连接范围：同名 Topic 为什么收不到告警
   path: _posts/2021-03-17-mqtt-topic-access-scope.md
   date: '2021-03-17'
   permalink: /tech/2021/03/17/mqtt-topic-access-scope/
   tags: *id014
   images:
   - /img/tech-notes/mqtt-topic-access-scope.svg
-  technology_since: '2019-01-01'
+  technology_since: '2020-09-22'
   privacy_reviewed: true
-  content_revision: 3
-  sha256: c828f9c557557ef5d8007f8857e8a429aa4f30df8379f3ac6ec7683de51e1461
+  content_revision: 4
+  sha256: ea96a4be5a4a8e5165a7159f0d760be641d1d97e257ff1a1df8af021f07226e4
 - note_id: redis-expiry-stampede
   title: 热点缓存过期：回源并发与失效窗口
   path: _posts/2021-03-07-redis-expiry-stampede.md
